@@ -2,7 +2,7 @@
 [Documentation of Project PDF](https://github.com/NargizaAlieva/database_final/blob/main/documentations/project_documentation.pdf)
 
 
-[Documentation Schema PDF](https://github.com/NargizaAlieva/database_final/blob/main/presentation.pdf)
+[Documentation Schema PDF](https://github.com/NargizaAlieva/database_final/blob/main/documentations/db_schima_documantation.pdf)
 
 
 [Presentation cite](https://www.canva.com/design/DAGY8r_2yS0/8OPSgiQP06J6wTbDAQwDXA/edit?utm_content=DAGY8r_2yS0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
