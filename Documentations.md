@@ -1,6 +1,8 @@
 
 [Documentation of Project PDF](https://github.com/NargizaAlieva/database_final/blob/main/documentations/project_documentation.pdf)
 
+[YouTube Presentation](https://www.youtube.com/watch?v=HooQOMbJIXI)
+
 
 [Documentation Schema PDF](https://github.com/NargizaAlieva/database_final/blob/main/documentations/db_schima_documantation.pdf)
 
@@ -13,6 +15,9 @@
 
 
 ![DataBase Schema](https://github.com/NargizaAlieva/database_final/blob/main/documentations/database_schema.png)
+
+
+
 
 
 
