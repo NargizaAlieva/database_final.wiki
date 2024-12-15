@@ -1,9 +1,6 @@
-[Documentation of Project Cite](https://www.overleaf.com/read/xhbjcfdpnsnp#b72539)
 
 [Documentation of Project PDF](https://github.com/NargizaAlieva/database_final/blob/main/documentations/project_documentation.pdf)
 
-
-[Documentation of Query](https://www.overleaf.com/read/cybxvtqggpqp#cdc24f)
 
 [Documentation Schema PDF](https://github.com/NargizaAlieva/database_final/blob/main/presentation.pdf)
 
