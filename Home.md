@@ -124,6 +124,121 @@ CREATE TABLE IF NOT EXISTS Feedback (
 );
 ```
 
+## 6. Backend Implementation (Java Spring Boot) 
+### 6.2 Overview: 
+The backend is built with Spring Boot and follows the RESTful API prin- ciples. It 
+communicates with the PostgreSQL database using Spring Data JPA and Flyway. 
+1. Main Components 
+• Database: The backend interacts with a relational database to store and retrieve data. Key 
+entities include Course, Student, Instructor, Enrollment, Feedback, and Category. 
+• APIs: The backend exposes RESTful APIs for client interactions, allowing frontend 
+components to access course listings, enrollments, feedback, and user profiles. 
+• Error Handling: Robust error handling is implemented to manage issues such as missing 
+data, incorrect input formats, and connection failures. 
+2. Key Functionalities 
+1. Course Management: 
+o Endpoints: 
+▪ /course/get-course-by-name/{courseName}: This endpoint retrieves a list of 
+courses by their name. It returns a ResponseEntity with a Response object 
+containing the course data or an error message. 
+▪ /course/get-all-courses: This endpoint retrieves all courses from the 
+database. It returns a ResponseEntity with a Response object containing a 
+list of all courses or an error message. 
+▪ /course/get-course-by-category-name/{categoryName}: This endpoint 
+retrieves courses associated with a specific category name. 
+▪ /course/get-course-by-instructor-name/{instructorName}: This endpoint 
+retrieves courses offered by a specific instructor. 
+▪ /course/get-course-by-student-name/{studentName}: This endpoint retrieves 
+courses associated with a specific student. 
+▪ /course/create-course: This endpoint creates a new course based on the 
+provided data in a CourseDtoRequest object. 
+▪ /course/update-course: This endpoint updates an existing course. 
+▪ /course/sort-by-duration: This endpoint retrieves and sorts all courses by 
+their duration. 
+▪ /course/sort-by-price: This endpoint retrieves and sorts all courses by their 
+price. 
+▪ /course/sort-by-enrollments: This endpoint retrieves and sorts all courses by 
+the number of enrollments. 
+▪ /course/sort-by-rating: This endpoint retrieves and sorts all courses by their 
+rating. 
+2. Student Management: 
+o Endpoints: 
+▪ /student/get-student-by-name/{studentName}: Retrieves a list of students 
+based on their name. 
+▪ /student/get-student-by-course-id/{courseId}: Retrieves students by course 
+ID. 
+▪ /student/get-all-student: Retrieves all students from the database. 
+▪ /student/create-student: Creates a new student using the provided 
+StudentDto. 
+▪ /student/update-student: Updates an existing student using the provided 
+StudentDto. 
+▪ /student/sort-by-name: Retrieves and sorts students by their name. 
+3. Instructor Management: 
+o Endpoints: 
+▪ /instructor/get-instructor-by-name/{instructorName}: Retrieves a list of 
+instructors based on their name. 
+▪ /instructor/get-all-instructors: Retrieves all instructors from the database. 
+▪ /instructor/create-instructor: Creates a new instructor using the provided 
+InstructorDto. 
+▪ /instructor/update-instructor: Updates an existing instructor using the 
+provided InstructorDto. 
+▪ /instructor/sort-by-name: Retrieves and sorts instructors by their name. 
+4. Enrollment Management: 
+o Endpoints: 
+▪ /enrollment/get-enrollment-by-course-id/{courseId}: This endpoint retrieves 
+a list of enrollments associated with a specific course ID. 
+▪ /enrollment/get-enrollment-by-student-id/{studentId}: This endpoint 
+retrieves a list of enrollments for a specific student ID. 
+▪ /enrollment/get-all-enrollment: This endpoint retrieves all enrollments from 
+the database. 
+▪ /enrollment/create-enrollment: This endpoint creates a new enrollment based 
+on the provided data in an EnrollmentDto object. 
+▪ /enrollment/delete-enrollment/{courseId}/{studentName}: This endpoint 
+deletes an enrollment based on the course ID and student name. 
+▪ /enrollment/sort-by-date: This endpoint sorts enrollments by their enrollment 
+date. 
+▪ /enrollment/sort-by-completion-status: This endpoint sorts enrollments by 
+completion status. 
+5. Feedback System: 
+o Endpoints: 
+▪ /feedback/get-feedback-by-course-name/{courseName}: This endpoint 
+retrieves a list of feedbacks associated with a specific course name. 
+▪ /feedback/get-feedback-by-student-name/{studentName}: This endpoint 
+retrieves a list of feedbacks for a specific student name. 
+▪ /feedback/get-all-feedback: This endpoint retrieves all feedbacks from the 
+database. 
+▪ /feedback/create-feedback: This endpoint creates a new feedback based on 
+the provided data in a FeedbackDto object. 
+▪ /feedback/update-feedback: This endpoint updates an existing feedback 
+based on the provided FeedbackDto data. 
+▪ /feedback/delete-feedback/{feedbackId}: This endpoint deletes a feedback 
+based on the provided feedback ID. 
+▪ /feedback/sort-by-rating: This endpoint sorts feedbacks by their rating. 
+▪ /feedback/sort-by-date: This endpoint sorts feedbacks by the feedback date. 
+6. Category Management: 
+o Endpoints: 
+▪ /category/create-category This endpoint creates a new category. It expects a 
+CategoryDto object in the request body and returns a ResponseEntity with a 
+Response object containing the created category data or an error message. 
+▪ /category/get-category-by-name/{categoryName}: This endpoint retrieves a 
+category by its name. It returns a ResponseEntity with a Response object 
+containing the category data or an error message. 
+▪ /category/get-all-category: This endpoint retrieves all categories from the 
+database. It returns a ResponseEntity with a Response object containing a 
+list of all categories or an error message. 
+▪ /category/update-category: This endpoint updates an existing category. It 
+expects a CategoryDto object in the request body and returns a 
+ResponseEntity with a Response object containing the updated category data 
+or an error message./category/delete/{id}: Removes a category from the 
+system. 
+▪ /category/sort-by-name: This endpoint sorts all categories by their name. 
+3. Error Handling 
+• Failed Requests: 
+o 404 Not Found: Returned when a resource does not exist. 
+o 400 Bad Request: Returned for invalid input or missing required fields. 
+o 500 Internal Server Error: Returned for server-side issues; users are advised to 
+contact support if this persists. 
+
 ## 8. How to run our project 
 ### 8.1 Prerequisites
     - 1. Download PostgreSQL 16:
@@ -134,7 +249,7 @@ CREATE TABLE IF NOT EXISTS Feedback (
         - Open SQL PowerShell or your preferred PostgreSQL client (like pgAdmin).
         - Create a new database named brain_rush:
         - CREATE DATABASE brain_rush;
-### 7.1 Running the Brain Rush Project with Flyway
+### 8.1 Running the Brain Rush Project with Flyway
     - 1. Open the Project:
         - Open your favorite Integrated Development Environment (IDE) like IntelliJ IDEA, Eclipse, or Visual Studio Code.
         - Import or open the Brain Rush project in your IDE.
