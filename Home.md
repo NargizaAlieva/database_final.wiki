@@ -13,10 +13,8 @@ This document provides an overview of the Brain Rush project, covering the syste
 3. [Conceptual Design](#3-conceptual-design)
 4. [Logical Design](#4-logical-design)
 5. [Database Setup](#5-database-setup)
-6. [Backend Implementation (Java Spring Boot)](#6-backend-implementation-java-spring-boot)
-7. [Frontend Implementation (Thymeleaf)](#7-frontend-implementation-thymeleaf)
-8. [How to run our project](#8-how-to-run-our-project)
-9. [Maintanse project](#9-maintanse-project)
+6. [How to run our project](#8-how-to-run-our-project)
+7. [Maintanse project](#9-maintanse-project)
 
 ## 1. Project Overview
 ### 1.1 Title:
